@@ -1,4 +1,4 @@
-## Staff Software Engineer 👋
+## ✨Staff Software Engineer✨
 
 <!--
 **Rikimaru001-crypto/Rikimaru001-crypto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,4 +14,4 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-##✨Staff Software Engineer✨
+Technical Skills
