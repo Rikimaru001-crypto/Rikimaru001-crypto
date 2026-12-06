@@ -1,17 +1,15 @@
-## ✨Staff Software Engineer✨
+⚡ Software Engineer | AI & Backend Developer ⚡
 
-<!--
-**Rikimaru001-crypto/Rikimaru001-crypto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
 Technical Skills
+
+Languages: Python, JavaScript, TypeScript, Java, SQL
+
+Backend: FastAPI, Django, Node.js, REST APIs
+
+AI & ML: LLMs, RAG, LangChain, LangGraph, OpenAI API
+
+Databases: PostgreSQL, MySQL, MongoDB, Redis
+
+Cloud & DevOps: Docker, AWS, Git, GitHub Actions
+
+Tools: Linux, VS Code, Postman
